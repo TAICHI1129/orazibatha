@@ -1,44 +1,38 @@
 # Orazibatha
 
-Orazibatha is a developing language project focused on systematic semantic classification and compact expression. Its design combines structured word formation, positional interpretation, and a logically organized grammatical system.
-
-The project is documented in English so that readers outside the development process can consult the current specification.
+Orazibatha is a systematic language built around semantic classification, positional word formation, and logically marked grammatical relations.
 
 ## Documentation
 
-- **[Grammar](grammar.html)** — phonology, orthography, word classes, semantic values, and established word-formation rules.
-- **[Dictionary](dictionary.html)** — the published Orazibatha–English vocabulary.
-- **[Dictionary source](dictionary.txt)** — the plain-text source used to generate the HTML dictionary.
+- **[Grammar](grammar.html)** — the sound system, orthography, word classes, semantic systems, numerals, and sentence grammar.
+- **[Dictionary](dictionary.html)** — the Orazibatha–English vocabulary.
+- **[Dictionary source](dictionary.txt)** — the plain-text source from which the published dictionary is generated.
 
-## Project structure
+## Repository structure
 
 | Path | Purpose |
 |---|---|
 | `index.html` | Project homepage |
-| `grammar.html` | Current grammar reference |
-| `dictionary.txt` | Authoritative plain-text vocabulary |
-| `dictionary.html` | Generated, self-contained dictionary page |
+| `grammar.html` | Grammar reference |
+| `dictionary.txt` | Authoritative vocabulary source |
+| `dictionary.html` | Generated standalone HTML dictionary |
 | `build_dictionary.py` | Dictionary HTML generator |
-| `.github/workflows/build-dictionary.yml` | Automatic dictionary build workflow |
+| `.github/workflows/build-dictionary.yml` | Automatic dictionary build |
 | `assets/style.css` | Shared responsive design |
 
 ## Updating the dictionary
 
-Edit `dictionary.txt`. Each non-empty line contains a headword followed by its English translation:
+Add one entry per line to `dictionary.txt`. Each line consists of a headword, one space, and its English translation:
 
 ```text
 word English translation
 anotherword another English translation
 ```
 
-Commit the change to `main`. GitHub Actions runs `build_dictionary.py`, sorts the entries alphabetically, writes a complete HTML document to `dictionary.html`, and commits the generated page. The published dictionary does not fetch JSON or load its vocabulary from an external data file at runtime.
+Commit the change to the `main` branch. GitHub Actions runs the generator, sorts entries alphabetically, and commits the complete `dictionary.html` page. The published dictionary contains its entries directly in HTML and does not fetch JSON or external vocabulary data at runtime.
 
-The generator rejects malformed lines and duplicate headwords.
-
-## Specification status
-
-The grammar page distinguishes established rules from areas that remain under development. In particular, the complete sentence syntax and some detailed interpretation rules have not yet been finalized. They are intentionally not presented as settled grammar.
+The generator checks for malformed entries and duplicate headwords.
 
 ## License
 
-No reuse license has been declared yet. Unless a license is added, the repository contents are not granted an open-source reuse license by default.
+No reuse license has been declared. All rights remain with their respective rights holders unless a license is added.
