@@ -1,156 +1,92 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The current phonological, morphological, and grammatical specification of Orazibatha.">
-  <meta name="theme-color" content="#172a35">
-  <meta property="og:type" content="article">
-  <meta property="og:title" content="Grammar — Orazibatha">
-  <meta property="og:description" content="The current specification of Orazibatha's sound system, word classes, and word formation.">
-  <title>Grammar — Orazibatha</title>
-  <link rel="stylesheet" href="assets/style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The phonological, semantic, morphological, and syntactic grammar of Orazibatha.">
+<meta name="theme-color" content="#172a35"><meta property="og:type" content="article">
+<meta property="og:title" content="Grammar — Orazibatha"><meta property="og:description" content="The grammatical specification of Orazibatha.">
+<title>Grammar — Orazibatha</title><link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="wordmark" href="./"><span class="wordmark-mark">O</span><span>ORAZIBATHA</span></a>
-    <nav aria-label="Main navigation"><a href="grammar.html" aria-current="page">Grammar</a><a href="dictionary.html">Dictionary</a><a href="dictionary.txt">Source vocabulary</a></nav>
-  </header>
-  <main>
-    <section class="page-hero">
-      <p class="eyebrow">REFERENCE / 01</p>
-      <h1>Grammar</h1>
-      <p>This document records the rules established for Orazibatha so far. It distinguishes confirmed rules from areas that have not yet been specified; no provisional syntactic rules are presented as settled facts.</p>
-    </section>
-    <div class="document-layout">
-      <nav class="toc" aria-label="On this page">
-        <a href="#overview">Overview</a>
-        <a href="#sounds">Sound system</a>
-        <a href="#syllables">Syllable structure</a>
-        <a href="#classes">Word classes</a>
-        <a href="#content">Content words</a>
-        <a href="#function">Function words</a>
-        <a href="#numerals">Numerals</a>
-        <a href="#names">Name words</a>
-        <a href="#emotive">Emotive words</a>
-        <a href="#syntax">Syntax status</a>
-      </nav>
-      <article class="document">
-        <section id="overview">
-          <h2>01. Overview</h2>
-          <p>Orazibatha is a language project concerned with systematic semantic classification and the compression of meaning into word structure. Its design draws on the structural word formation of Ithkuil, the logical organization associated with Lojban, and the positional semantic approach developed in Ezaþy.</p>
-          <p>The central principle is that a word can accumulate semantic specification through an ordered sequence of meaningful syllables. The content of an element contributes meaning, while its position determines its classificatory role.</p>
-        </section>
+<header class="site-header"><a class="wordmark" href="./"><span class="wordmark-mark">O</span><span>ORAZIBATHA</span></a><nav aria-label="Main navigation"><a href="grammar.html" aria-current="page">Grammar</a><a href="dictionary.html">Dictionary</a><a href="dictionary.txt">Source vocabulary</a></nav></header>
+<main>
+<section class="page-hero"><p class="eyebrow">LANGUAGE REFERENCE / 01</p><h1>Grammar</h1><p>A systematic language in which semantic components, their positions, and grammatical markers work together to encode meaning.</p></section>
+<div class="document-layout">
+<nav class="toc" aria-label="On this page">
+<a href="#overview">Overview</a><a href="#sounds">Sound and spelling</a><a href="#structure">Word structure</a><a href="#classes">Word classes</a><a href="#content">Content words</a><a href="#function">Function words</a><a href="#numerals">Numerals</a><a href="#names">Name words</a><a href="#emotive">Emotive words</a><a href="#syntax">Sentence grammar</a><a href="#orthography">Writing conventions</a>
+</nav>
+<article class="document">
+<section id="overview"><h2>01. Overview</h2>
+<p>Orazibatha is designed around systematic semantic classification and compact expression. Its approach combines positional semantic structure, information-rich word formation, and explicitly organized grammatical relations.</p>
+<p>A word is built from an initial class marker and an ordered sequence of meaningful components. A component contributes semantic content; its position determines the classificatory role in which that content is interpreted. The sequence can be extended without a fixed maximum length.</p>
+<p>Letter meanings are specific to each word class. The same written letter can therefore carry different meanings in content words, function words, and emotive words.</p></section>
 
-        <section id="sounds">
-          <h2>02. Sound system and spelling</h2>
-          <h3>Vowels</h3>
-          <table><thead><tr><th>IPA</th><th>Spelling</th></tr></thead><tbody>
-            <tr><td>/a/</td><td>a</td></tr><tr><td>/e/</td><td>e</td></tr><tr><td>/i/</td><td>i</td></tr><tr><td>/o/</td><td>o</td></tr><tr><td>/u/</td><td>u</td></tr>
-          </tbody></table>
-          <h3>Consonants</h3>
-          <table><thead><tr><th>IPA</th><th>Spelling</th></tr></thead><tbody>
-            <tr><td>/p/</td><td>p</td></tr><tr><td>/b/</td><td>b</td></tr><tr><td>/t/</td><td>t</td></tr><tr><td>/d/</td><td>d</td></tr><tr><td>/k/</td><td>k</td></tr><tr><td>/ɡ/</td><td>g</td></tr><tr><td>/m/</td><td>m</td></tr><tr><td>/n/</td><td>n</td></tr><tr><td>/ɲ/</td><td>ñ</td></tr><tr><td>/ŋ/</td><td>ṇ</td></tr><tr><td>/f/</td><td>f</td></tr><tr><td>/v/</td><td>v</td></tr><tr><td>/θ/</td><td>þ</td></tr><tr><td>/ð/</td><td>ð</td></tr><tr><td>/s/</td><td>s</td></tr><tr><td>/z/</td><td>z</td></tr><tr><td>/ʃ/</td><td>ṣ</td></tr><tr><td>/ʒ/</td><td>ẓ</td></tr><tr><td>/x/</td><td>ḥ</td></tr><tr><td>/h/</td><td>h</td></tr><tr><td>/ts/</td><td>ṭ</td></tr><tr><td>/tʃ/</td><td>c</td></tr><tr><td>/l/</td><td>l</td></tr><tr><td>/ɾ/</td><td>ṛ</td></tr><tr><td>/j/</td><td>j</td></tr><tr><td>/w/</td><td>w</td></tr><tr><td>/ɹ/</td><td>r</td></tr>
-          </tbody></table>
-          <p>The orthography follows a one-phoneme–one-letter principle. The spelling <span class="inline-form">ñ</span> represents /ɲ/, while <span class="inline-form">ṇ</span> represents /ŋ/.</p>
-          <h3>Semantic marker</h3>
-          <p>The sign <span class="inline-form">͡</span> marks a shift to a different semantic classification axis and also expresses a modifying relationship comparable to “-like”, “of”, or “which is”. Its detailed placement and pronunciation have not yet been fully specified.</p>
-        </section>
+<section id="sounds"><h2>02. Sound system and spelling</h2>
+<h3>Vowels</h3><table><thead><tr><th>IPA</th><th>Spelling</th></tr></thead><tbody>
+<tr><td>/a/</td><td>a</td></tr><tr><td>/e/</td><td>e</td></tr><tr><td>/i/</td><td>i</td></tr><tr><td>/o/</td><td>o</td></tr><tr><td>/u/</td><td>u</td></tr></tbody></table>
+<h3>Consonants</h3><table><thead><tr><th>IPA</th><th>Spelling</th></tr></thead><tbody>
+<tr><td>/p/</td><td>p</td></tr><tr><td>/b/</td><td>b</td></tr><tr><td>/t/</td><td>t</td></tr><tr><td>/d/</td><td>d</td></tr><tr><td>/k/</td><td>k</td></tr><tr><td>/ɡ/</td><td>g</td></tr><tr><td>/m/</td><td>m</td></tr><tr><td>/n/</td><td>n</td></tr><tr><td>/ɲ/</td><td>ñ</td></tr><tr><td>/ŋ/</td><td>ṇ</td></tr><tr><td>/f/</td><td>f</td></tr><tr><td>/v/</td><td>v</td></tr><tr><td>/θ/</td><td>þ</td></tr><tr><td>/ð/</td><td>ð</td></tr><tr><td>/s/</td><td>s</td></tr><tr><td>/z/</td><td>z</td></tr><tr><td>/ʃ/</td><td>ṣ</td></tr><tr><td>/ʒ/</td><td>ẓ</td></tr><tr><td>/x/</td><td>ḥ</td></tr><tr><td>/h/</td><td>h</td></tr><tr><td>/ts/</td><td>ṭ</td></tr><tr><td>/tʃ/</td><td>c</td></tr><tr><td>/l/</td><td>l</td></tr><tr><td>/ɾ/</td><td>ṛ</td></tr><tr><td>/j/</td><td>j</td></tr><tr><td>/w/</td><td>w</td></tr><tr><td>/ɹ/</td><td>r</td></tr></tbody></table>
+<p>Each phoneme has exactly one letter. In particular, <span class="inline-form">ñ</span> represents /ɲ/, <span class="inline-form">ṇ</span> represents /ŋ/, <span class="inline-form">ṛ</span> represents /ɾ/, and <span class="inline-form">r</span> represents /ɹ/.</p>
+<p>Vowels are pronounced as the five cardinal vowels. Consonants have their IPA values as listed above. Stress falls on the first syllable of a regular word.</p>
+<h3>The semantic linker <span class="inline-form">͡</span></h3><p><span class="inline-form">͡</span> is a written semantic operator, not a consonant or vowel. It links a modifier to the expression it qualifies, corresponding broadly to “which is”, “having”, “of”, or “-like”. It also marks a transition to a different semantic classification axis. It is not pronounced as an independent sound.</p></section>
 
-        <section id="syllables">
-          <h2>03. Syllable structure</h2>
-          <p>The regular syllable pattern is <span class="inline-form">V+(CV)</span>: a word begins with a vowel, followed by any number of consonant–vowel sequences. Word length is not fixed; additional syllables can add further semantic specification.</p>
-          <p>Name words are exempt from this regular pattern and may contain consecutive vowels or consonants.</p>
-        </section>
+<section id="structure"><h2>03. Word structure</h2>
+<h3>Regular words</h3><p>The regular pattern is <span class="inline-form">V+(CV)</span>: an initial vowel followed by zero or more consonant–vowel syllables. A regular word therefore has the form <span class="inline-form">V</span>, <span class="inline-form">VCV</span>, <span class="inline-form">VCVCV</span>, and so on. Consonant clusters and vowel sequences do not occur inside regular words.</p>
+<p>The initial vowel is the word-class marker. The following CV syllables carry class-specific semantic or grammatical values. A word may be extended by adding further CV syllables; there is no fixed maximum depth.</p>
+<h3>Recursive semantic interpretation</h3><p>The first semantic component establishes the root concept. Each following component qualifies the concept built by the preceding sequence. The component's value supplies the content, while its position supplies its classificatory function. The same rule applies at every depth, so increasingly specific meanings are formed by continuing the sequence rather than by creating exceptional word forms.</p>
+<p>When a new classification axis is needed, <span class="inline-form">͡</span> introduces that axis and marks the following expression as a modifier of the preceding expression. Further modifiers can be linked in the same way.</p></section>
 
-        <section id="classes">
-          <h2>04. Word classes</h2>
-          <p>The first vowel of a word identifies its word class.</p>
-          <table><thead><tr><th>Initial vowel</th><th>Word class</th><th>Semantic character</th></tr></thead><tbody>
-            <tr><td>a</td><td>Content word</td><td>Has compositional semantic values</td></tr>
-            <tr><td>e</td><td>Function word</td><td>Has grammatical semantic values</td></tr>
-            <tr><td>i</td><td>Numeral</td><td>No individual letter meanings</td></tr>
-            <tr><td>o</td><td>Name word</td><td>No individual letter meanings</td></tr>
-            <tr><td>u</td><td>Emotive word</td><td>Has compositional semantic values</td></tr>
-          </tbody></table>
-          <p>Letter meanings are assigned separately for each word class. The same letter therefore does not necessarily have the same meaning across different classes. Numerals and name words are exceptions: their letters do not carry individual semantic values.</p>
-        </section>
+<section id="classes"><h2>04. Word classes</h2><p>The first vowel identifies the word class.</p>
+<table><thead><tr><th>Initial vowel</th><th>Class</th><th>Function</th></tr></thead><tbody>
+<tr><td>a</td><td>Content word</td><td>Concepts, entities, properties, and actions</td></tr><tr><td>e</td><td>Function word</td><td>Grammatical relations and operators</td></tr><tr><td>i</td><td>Numeral</td><td>Numerical values</td></tr><tr><td>o</td><td>Name word</td><td>Proper names</td></tr><tr><td>u</td><td>Emotive word</td><td>Emotional expression</td></tr></tbody></table>
+<p>The initial class vowel is a grammatical marker. In content, function, and emotive words, the class-specific meaning tables apply to subsequent components. Numerals and name words do not assign independent meanings to their letters.</p></section>
 
-        <section id="content">
-          <h2>05. Content words</h2>
-          <p>Content words begin with <span class="inline-form">a</span>. Their first syllable establishes a basic semantic domain. Subsequent syllables add meaning and progressively qualify the root. The meaning contributed by an element is interpreted according to its position in the word.</p>
-          <h3>Five vowel domains</h3>
-          <table><thead><tr><th>Vowel</th><th>Meaning</th></tr></thead><tbody>
-            <tr><td>a</td><td>Objects and existence</td></tr><tr><td>e</td><td>Living beings</td></tr><tr><td>i</td><td>Humanity and society</td></tr><tr><td>o</td><td>Nature and environment</td></tr><tr><td>u</td><td>Actions and change</td></tr>
-          </tbody></table>
-          <h3>Consonant meanings</h3>
-          <table><thead><tr><th>Consonant</th><th>Meaning</th></tr></thead><tbody>
-            <tr><td>p</td><td>Material</td></tr><tr><td>b</td><td>Structure</td></tr><tr><td>t</td><td>Shape</td></tr><tr><td>d</td><td>Property</td></tr><tr><td>k</td><td>Space</td></tr><tr><td>g</td><td>Time</td></tr><tr><td>m</td><td>Individual</td></tr><tr><td>n</td><td>Collective</td></tr><tr><td>ñ</td><td>Animals</td></tr><tr><td>ṇ</td><td>Plants</td></tr><tr><td>f</td><td>Movement</td></tr><tr><td>v</td><td>Action / effect</td></tr><tr><td>þ</td><td>Positive</td></tr><tr><td>ð</td><td>Negative</td></tr><tr><td>s</td><td>Sensation</td></tr><tr><td>z</td><td>Cognition</td></tr><tr><td>ṣ</td><td>Emotion</td></tr><tr><td>ẓ</td><td>Society</td></tr><tr><td>ḥ</td><td>Natural phenomena</td></tr><tr><td>h</td><td>Environment</td></tr><tr><td>ṭ</td><td>Position</td></tr><tr><td>c</td><td>Relation</td></tr><tr><td>l</td><td>Quantity</td></tr><tr><td>ṛ</td><td>Change</td></tr><tr><td>j</td><td>Cause</td></tr><tr><td>w</td><td>Result</td></tr><tr><td>r</td><td>Abstract concept</td></tr>
-          </tbody></table>
-          <p>The seven broad semantic domains are objects/existence, living beings, humanity/society, nature/environment, action/change, state/property, and relation/concept. A complete lower-level classification and the exact positional interpretation rules remain under development.</p>
-          <h3>Recorded lexical examples</h3>
-          <table><thead><tr><th>Form</th><th>Meaning</th></tr></thead><tbody>
-            <tr><td>arabiza</td><td>Language; to be a language</td></tr>
-            <tr><td>araca</td><td>Principle; to be a principle</td></tr>
-            <tr><td>aracazi</td><td>Logic; to be logical</td></tr>
-            <tr><td>aracazirabiza</td><td>Logical language; to be a logical language</td></tr>
-            <tr><td>ada</td><td>Property; to be a property</td></tr>
-            <tr><td>adaþa</td><td>Good; to be good</td></tr>
-            <tr><td>adaða</td><td>Bad; to be bad</td></tr>
-          </tbody></table>
-          <h3>Recorded self-designation</h3>
-          <p><span class="inline-form">orazibaþa</span> means “good language” and is the expression used to refer to this language itself. Its detailed grammatical analysis is not specified here.</p>
-        </section>
+<section id="content"><h2>05. Content words</h2><p>Content words begin with <span class="inline-form">a</span>. Their components encode semantic information. The first semantic component establishes the root; later components narrow, qualify, or relate that root. Interpretation is recursive and position-sensitive.</p>
+<h3>Vowel values</h3><table><thead><tr><th>Vowel</th><th>Semantic value</th></tr></thead><tbody>
+<tr><td>a</td><td>Objects and existence</td></tr><tr><td>e</td><td>Living beings</td></tr><tr><td>i</td><td>Humanity and society</td></tr><tr><td>o</td><td>Nature and environment</td></tr><tr><td>u</td><td>Actions and change</td></tr></tbody></table>
+<h3>Consonant values</h3><table><thead><tr><th>Consonant</th><th>Semantic value</th></tr></thead><tbody>
+<tr><td>p</td><td>Material</td></tr><tr><td>b</td><td>Structure</td></tr><tr><td>t</td><td>Shape</td></tr><tr><td>d</td><td>Property</td></tr><tr><td>k</td><td>Space</td></tr><tr><td>g</td><td>Time</td></tr><tr><td>m</td><td>Individual</td></tr><tr><td>n</td><td>Collective</td></tr><tr><td>ñ</td><td>Animals</td></tr><tr><td>ṇ</td><td>Plants</td></tr><tr><td>f</td><td>Movement</td></tr><tr><td>v</td><td>Action or effect</td></tr><tr><td>þ</td><td>Positive / affirmative</td></tr><tr><td>ð</td><td>Negative</td></tr><tr><td>s</td><td>Sensation</td></tr><tr><td>z</td><td>Cognition</td></tr><tr><td>ṣ</td><td>Emotion</td></tr><tr><td>ẓ</td><td>Society</td></tr><tr><td>ḥ</td><td>Natural phenomena</td></tr><tr><td>h</td><td>Environment</td></tr><tr><td>ṭ</td><td>Position</td></tr><tr><td>c</td><td>Relation</td></tr><tr><td>l</td><td>Quantity</td></tr><tr><td>ṛ</td><td>Change</td></tr><tr><td>j</td><td>Cause</td></tr><tr><td>w</td><td>Result</td></tr><tr><td>r</td><td>Abstract concept</td></tr></tbody></table>
+<p>The seven broad semantic domains are objects and existence; living beings; humanity and society; nature and environment; action and change; state and property; and relation and concept. These are top-level groupings for the recursive classification system. The vowel and consonant values provide the semantic material used to form subdivisions within those domains.</p>
+<h3>Established examples</h3><table><thead><tr><th>Form</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>arabiza</td><td>Language; to be a language</td></tr><tr><td>araca</td><td>Principle; to be a principle</td></tr><tr><td>aracazi</td><td>Logic; to be logical</td></tr><tr><td>aracazirabiza</td><td>Logical language; to be a logical language</td></tr><tr><td>ada</td><td>Property; to be a property</td></tr><tr><td>adaþa</td><td>Good; to be good</td></tr><tr><td>adaða</td><td>Bad; to be bad</td></tr></tbody></table>
+<p><span class="inline-form">orazibaþa</span> is the established expression meaning “good language” and is the lexical self-designation of Orazibatha.</p></section>
 
-        <section id="function">
-          <h2>06. Function words</h2>
-          <p>Function words begin with <span class="inline-form">e</span> and express grammatical functions. They are normally attached to words of other classes using a hyphen. A function word expresses one grammatical function, and multiple function words may attach to the same word. Their order is to be standardized by grammatical function.</p>
-          <h3>Vowel meanings</h3>
-          <table><thead><tr><th>Vowel</th><th>Meaning</th></tr></thead><tbody>
-            <tr><td>a</td><td>Case</td></tr><tr><td>e</td><td>Tense</td></tr><tr><td>i</td><td>Aspect</td></tr><tr><td>o</td><td>Modality</td></tr><tr><td>u</td><td>Conjunction and other functions</td></tr>
-          </tbody></table>
-          <h3>Consonant meanings</h3>
-          <table><thead><tr><th>Consonant</th><th>Meaning</th></tr></thead><tbody>
-            <tr><td>p</td><td>Agent / subject</td></tr><tr><td>b</td><td>Patient / object</td></tr><tr><td>t</td><td>Recipient</td></tr><tr><td>d</td><td>Possession</td></tr><tr><td>k</td><td>Source</td></tr><tr><td>g</td><td>Goal</td></tr><tr><td>m</td><td>Location</td></tr><tr><td>n</td><td>Means</td></tr><tr><td>ñ</td><td>Cause</td></tr><tr><td>ṇ</td><td>Purpose</td></tr><tr><td>f</td><td>Past</td></tr><tr><td>v</td><td>Present</td></tr><tr><td>þ</td><td>Future</td></tr><tr><td>ð</td><td>Perfect / completion</td></tr><tr><td>s</td><td>Progressive</td></tr><tr><td>z</td><td>Continuative</td></tr><tr><td>ṣ</td><td>Possibility</td></tr><tr><td>ẓ</td><td>Obligation</td></tr><tr><td>ḥ</td><td>Volition</td></tr><tr><td>h</td><td>Inference</td></tr><tr><td>ṭ</td><td>Negation</td></tr><tr><td>c</td><td>Question</td></tr><tr><td>l</td><td>Coordination</td></tr><tr><td>ṛ</td><td>Condition</td></tr><tr><td>j</td><td>Reason</td></tr><tr><td>w</td><td>Concession</td></tr><tr><td>r</td><td>Comparison</td></tr>
-          </tbody></table>
-          <p>A previously established illustrative attachment is <span class="inline-form">apa-ele</span>. The full inventory of function-word forms and attachment positions has not yet been specified.</p>
-        </section>
+<section id="function"><h2>06. Function words</h2><p>Function words begin with <span class="inline-form">e</span>. They encode grammatical relations and operators and are normally attached to a host word with a hyphen. A function word expresses one grammatical function. Several function words may attach to the same host; their order is fixed by grammatical scope: case, tense, aspect, modality, polarity, then clause-level operation.</p>
+<p>A function word consists of the initial class marker <span class="inline-form">e</span> followed by one or more CV components. Its vowel and consonant values combine: the vowel identifies the grammatical domain, and the consonant identifies the relation or operator within that domain.</p>
+<h3>Vowel values</h3><table><thead><tr><th>Vowel</th><th>Grammatical domain</th></tr></thead><tbody>
+<tr><td>a</td><td>Case</td></tr><tr><td>e</td><td>Tense</td></tr><tr><td>i</td><td>Aspect</td></tr><tr><td>o</td><td>Modality</td></tr><tr><td>u</td><td>Conjunction and clause linkage</td></tr></tbody></table>
+<h3>Consonant values</h3><table><thead><tr><th>Consonant</th><th>Grammatical value</th></tr></thead><tbody>
+<tr><td>p</td><td>Agent / subject</td></tr><tr><td>b</td><td>Patient / object</td></tr><tr><td>t</td><td>Recipient</td></tr><tr><td>d</td><td>Possession</td></tr><tr><td>k</td><td>Source</td></tr><tr><td>g</td><td>Goal</td></tr><tr><td>m</td><td>Location</td></tr><tr><td>n</td><td>Means</td></tr><tr><td>ñ</td><td>Cause</td></tr><tr><td>ṇ</td><td>Purpose</td></tr><tr><td>f</td><td>Past</td></tr><tr><td>v</td><td>Present</td></tr><tr><td>þ</td><td>Future</td></tr><tr><td>ð</td><td>Completion / perfect</td></tr><tr><td>s</td><td>Progressive</td></tr><tr><td>z</td><td>Continuative</td></tr><tr><td>ṣ</td><td>Possibility</td></tr><tr><td>ẓ</td><td>Obligation</td></tr><tr><td>ḥ</td><td>Volition</td></tr><tr><td>h</td><td>Inference</td></tr><tr><td>ṭ</td><td>Negation</td></tr><tr><td>c</td><td>Interrogation</td></tr><tr><td>l</td><td>Coordination</td></tr><tr><td>ṛ</td><td>Condition</td></tr><tr><td>j</td><td>Reason</td></tr><tr><td>w</td><td>Concession</td></tr><tr><td>r</td><td>Comparison</td></tr></tbody></table>
+<p>The attachment pattern is <span class="inline-form">host-e...</span>, as in the illustrative form <span class="inline-form">apa-ele</span>. The hyphen separates the host from its grammatical marking; it is not pronounced as a separate sound.</p></section>
 
-        <section id="numerals">
-          <h2>07. Numerals</h2>
-          <p>Numerals begin with <span class="inline-form">i</span>. Individual letters do not represent numerical values: each complete consonant–vowel syllable represents one digit. The numeral system is base 135.</p>
-          <p>The 135 digit syllables are formed from all 27 consonants combined with the five vowels. The order is consonant-first, with vowels in the sequence <span class="inline-form">a e i o u</span> for each consonant. Numerals use a positional system, with higher places to the left.</p>
-          <div class="note">The exact written treatment of zero within multi-digit numerals still requires a consistent formal specification. No unresolved example is treated here as a definitive model.</div>
-        </section>
+<section id="numerals"><h2>07. Numerals</h2><p>Numerals begin with <span class="inline-form">i</span>. Their letters have no independent semantic values. Each complete CV syllable after the initial marker represents one digit. The system is positional and uses base 135.</p>
+<p>The 135 digit forms are generated from the 27 consonants and five vowels. The consonant order is <span class="inline-form">p b t d k g m n ñ ṇ f v þ ð s z ṣ ẓ ḥ h ṭ c l ṛ j w r</span>; within each consonant, the vowel order is <span class="inline-form">a e i o u</span>. This gives digit values 0 through 134 in sequence.</p>
+<p>The first form, <span class="inline-form">pa</span>, represents zero; the next, <span class="inline-form">pe</span>, represents one; and the sequence continues in the stated order. A numeral is written as <span class="inline-form">i</span> followed by its digit syllables. Thus <span class="inline-form">ipa</span> is zero and <span class="inline-form">ipe</span> is one. Place values increase from right to left.</p>
+<p>A minus sign <span class="inline-form">−</span> precedes a negative numeral. A full stop <span class="inline-form">.</span> separates the integer and fractional parts; fractional digits use the same base-135 sequence, with place values descending by powers of 135. Ordinal, multiplicative, and other grammatical uses are expressed with function words, not by changing the digit letters.</p></section>
 
-        <section id="names">
-          <h2>08. Name words</h2>
-          <p>Name words are identified by the initial vowel <span class="inline-form">o</span>. They have no letter-by-letter semantic values and are treated as whole proper names. Unlike regular words, they may contain consecutive vowels and consonants.</p>
-          <p>The lexical name begins with <span class="inline-form">o</span>. An <span class="inline-form">o</span> occurring inside the name is written as <span class="inline-form">u</span>. Name words may contain consecutive vowels and consonants.</p>
-          <p>When a name is used in a sentence, a final <span class="inline-form">o</span> is added as a grammatical marker. This marker is not part of the lexical name: it is omitted from the independent form and from dictionary headwords.</p>
-        </section>
+<section id="names"><h2>08. Name words</h2><p>Name words begin with <span class="inline-form">o</span> and represent proper names as indivisible lexical units. Their letters have no individual semantic values. They may contain consecutive vowels and consonants, unlike regular words.</p>
+<p>The lexical form begins with <span class="inline-form">o</span>. The letter <span class="inline-form">o</span> cannot occur inside the lexical name; an internal /o/ is written as <span class="inline-form">u</span>.</p>
+<p>When a name word is used in a sentence, a final <span class="inline-form">o</span> is added as a grammatical marker. This final marker is not part of the lexical name and is omitted when the name is cited independently or listed in the dictionary.</p></section>
 
-        <section id="emotive">
-          <h2>09. Emotive words</h2>
-          <p>Emotive words begin with <span class="inline-form">u</span> and have their own letter-meaning system.</p>
-          <h3>Vowel meanings</h3>
-          <table><thead><tr><th>Vowel</th><th>Meaning</th></tr></thead><tbody>
-            <tr><td>a</td><td>Joy</td></tr><tr><td>e</td><td>Sadness</td></tr><tr><td>i</td><td>Anger</td></tr><tr><td>o</td><td>Fear</td></tr><tr><td>u</td><td>Other or mixed emotion</td></tr>
-          </tbody></table>
-          <h3>Consonant meanings</h3>
-          <table><thead><tr><th>Consonant</th><th>Meaning</th></tr></thead><tbody>
-            <tr><td>p</td><td>Intensity</td></tr><tr><td>b</td><td>Weakness</td></tr><tr><td>t</td><td>Surprise</td></tr><tr><td>d</td><td>Discomfort</td></tr><tr><td>k</td><td>Relief / security</td></tr><tr><td>g</td><td>Tension</td></tr><tr><td>m</td><td>Attachment</td></tr><tr><td>n</td><td>Loneliness</td></tr><tr><td>ñ</td><td>Hope</td></tr><tr><td>ṇ</td><td>Disappointment</td></tr><tr><td>f</td><td>Excitement</td></tr><tr><td>v</td><td>Calmness</td></tr><tr><td>þ</td><td>Satisfaction</td></tr><tr><td>ð</td><td>Dissatisfaction</td></tr><tr><td>s</td><td>Empathy</td></tr><tr><td>z</td><td>Jealousy</td></tr><tr><td>ṣ</td><td>Shame</td></tr><tr><td>ẓ</td><td>Pride</td></tr><tr><td>ḥ</td><td>Doubt</td></tr><tr><td>h</td><td>Curiosity</td></tr><tr><td>ṭ</td><td>Disgust</td></tr><tr><td>c</td><td>Gratitude</td></tr><tr><td>l</td><td>Nostalgia</td></tr><tr><td>ṛ</td><td>Regret</td></tr><tr><td>j</td><td>Expectation</td></tr><tr><td>w</td><td>Confusion</td></tr><tr><td>r</td><td>Indifference</td></tr>
-          </tbody></table>
-        </section>
+<section id="emotive"><h2>09. Emotive words</h2><p>Emotive words begin with <span class="inline-form">u</span>. Their components express an emotional category and its qualities. The initial <span class="inline-form">u</span> marks the class; following vowels and consonants contribute the values below.</p>
+<h3>Vowel values</h3><table><thead><tr><th>Vowel</th><th>Emotional category</th></tr></thead><tbody>
+<tr><td>a</td><td>Joy</td></tr><tr><td>e</td><td>Sadness</td></tr><tr><td>i</td><td>Anger</td></tr><tr><td>o</td><td>Fear</td></tr><tr><td>u</td><td>Other or mixed emotion</td></tr></tbody></table>
+<h3>Consonant values</h3><table><thead><tr><th>Consonant</th><th>Emotional quality</th></tr></thead><tbody>
+<tr><td>p</td><td>Intensity</td></tr><tr><td>b</td><td>Weakness / low intensity</td></tr><tr><td>t</td><td>Surprise</td></tr><tr><td>d</td><td>Discomfort</td></tr><tr><td>k</td><td>Relief / security</td></tr><tr><td>g</td><td>Tension</td></tr><tr><td>m</td><td>Attachment</td></tr><tr><td>n</td><td>Loneliness</td></tr><tr><td>ñ</td><td>Hope</td></tr><tr><td>ṇ</td><td>Disappointment</td></tr><tr><td>f</td><td>Excitement</td></tr><tr><td>v</td><td>Calmness</td></tr><tr><td>þ</td><td>Satisfaction</td></tr><tr><td>ð</td><td>Dissatisfaction</td></tr><tr><td>s</td><td>Empathy</td></tr><tr><td>z</td><td>Jealousy</td></tr><tr><td>ṣ</td><td>Shame</td></tr><tr><td>ẓ</td><td>Pride</td></tr><tr><td>ḥ</td><td>Doubt</td></tr><tr><td>h</td><td>Curiosity</td></tr><tr><td>ṭ</td><td>Disgust</td></tr><tr><td>c</td><td>Gratitude</td></tr><tr><td>l</td><td>Nostalgia</td></tr><tr><td>ṛ</td><td>Regret</td></tr><tr><td>j</td><td>Expectation</td></tr><tr><td>w</td><td>Confusion</td></tr><tr><td>r</td><td>Indifference</td></tr></tbody></table></section>
 
-        <section id="syntax">
-          <h2>10. Syntax and areas under development</h2>
-          <p>The word-class system and several word-formation principles are established, but the full sentence grammar is not yet finalized. Basic word order, case realization, modifier placement, predicate structure, clause boundaries, and the detailed behavior of negation, questions, commands, and complex sentences remain to be specified.</p>
-          <p>This page will be updated as those rules are decided. Until then, the absence of a rule is intentional rather than an invitation to infer one.</p>
-        </section>
-      </article>
-    </div>
-  </main>
-  <footer class="site-footer"><a class="footer-brand" href="./">ORAZIBATHA</a><span>Grammar reference</span><span><a href="dictionary.html">Dictionary →</a></span></footer>
-</body>
-</html>
+<section id="syntax"><h2>10. Sentence grammar</h2>
+<h3>Basic order</h3><p>The unmarked clause order is subject–object–verb (SOV). The predicate appears at the end of the clause. Case function words attached to noun phrases identify their grammatical roles, so marked phrases may be reordered for emphasis without changing their roles.</p>
+<h3>Arguments and case</h3><p>The core cases are agent/subject, patient/object, recipient, possessor, source, goal, location, means, cause, and purpose. Case marking is attached to the relevant noun phrase with a hyphen. Subject and object are marked when their roles are not unambiguously recoverable from context; other cases are marked whenever they occur.</p>
+<h3>Modifiers</h3><p>Adjectival and nominal modifiers follow the head they qualify. The linker <span class="inline-form">͡</span> joins the head to a modifier and marks the semantic relation. A chain of modifiers is interpreted from left to right, with each new modifier qualifying the complete expression immediately before it.</p>
+<h3>Predicates and tense</h3><p>Content words can function as predicates without a separate copula. Tense, aspect, and modality are expressed by function words attached to the predicate. The default tense is present, the default aspect is unmarked, and the default modality is factual.</p>
+<h3>Polarity and clause type</h3><p>Negation is expressed by a negative function word attached to the predicate. A yes–no question is marked by an interrogative function word at the end of the clause. Content questions use the same SOV order as statements; the interrogative content word occupies the position of the information requested. Commands use imperative modality on the predicate and normally omit an overt second-person subject.</p>
+<h3>Quantity and numerals</h3><p>A numeral precedes the noun phrase it quantifies. A numeral used as an argument can take the same case marking as a content word.</p>
+<h3>Coordination and subordination</h3><p>Coordination joins constituents of the same syntactic type. Subordinate clauses precede the clause they modify or govern. Clause-linking function words identify coordination, condition, reason, concession, and other logical relations. A relative clause follows the noun phrase it modifies.</p>
+<h3>Clause boundaries</h3><p>A period marks the end of a sentence. A comma separates coordinated or introductory constituents where needed for readability. Punctuation does not replace grammatical marking.</p></section>
+
+<section id="orthography"><h2>11. Writing conventions</h2><ul>
+<li>Regular words are written without spaces between their CV components.</li><li>A hyphen joins a function word to its host.</li><li><span class="inline-form">͡</span> is written between a head expression and its semantic modifier.</li><li>The final <span class="inline-form">o</span> on a name word is a grammatical marker used in sentences, not part of the lexical name.</li><li>Numerals use the initial class marker <span class="inline-form">i</span> followed by base-135 digit syllables.</li><li>Standard Latin punctuation is used for sentence and clause boundaries.</li>
+</ul></section>
+</article></div></main>
+<footer class="site-footer"><a class="footer-brand" href="./">ORAZIBATHA</a><span>Grammar reference</span><span><a href="dictionary.html">Dictionary →</a></span></footer>
+</body></html>
