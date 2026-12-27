@@ -1,69 +1,47 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The Orazibatha–English dictionary.">
-  <meta name="theme-color" content="#172a35">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Dictionary — Orazibatha">
-  <meta property="og:description" content="Browse the Orazibatha vocabulary with English translations.">
-  <title>Dictionary — Orazibatha</title>
-  <link rel="stylesheet" href="assets/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Orazibatha–English dictionary with nominal and predicative meanings.">
+<meta name="theme-color" content="#111416">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dictionary — Orazibatha">
+<meta property="og:description" content="Lexical meanings and predicative readings in Orazibatha.">
+<title>Dictionary — Orazibatha</title>
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="wordmark" href="./"><span class="wordmark-mark">O</span><span>ORAZIBATHA</span></a>
-    <nav aria-label="Main navigation"><a href="grammar.html">Grammar</a><a href="dictionary.html" aria-current="page">Dictionary</a><a href="dictionary.txt">Source vocabulary</a></nav>
-  </header>
-  <main>
-    <section class="page-hero">
-      <p class="eyebrow">REFERENCE / 02</p>
-      <h1>Dictionary</h1>
-      <p>Orazibatha vocabulary with English translations. This page is generated from the plain-text source file and contains its entries directly in the HTML.</p>
-    </section>
-    <section class="dictionary-section" aria-label="Dictionary entries">
-      <div class="dictionary-tools">
-        <label class="sr-only" for="dictionary-search">Search dictionary</label>
-        <input id="dictionary-search" type="search" placeholder="Search words or meanings…" autocomplete="off">
-        <span class="entry-count" id="entry-count">8 ENTRIES</span>
-      </div>
-      <table class="dictionary-table">
-        <thead><tr><th scope="col">ORAZIBATHA</th><th scope="col">ENGLISH</th></tr></thead>
-        <tbody id="dictionary-entries">
-          <tr data-headword="ada"><td lang="und">ada</td><td>property to be a property</td></tr>
-          <tr data-headword="adaða"><td lang="und">adaða</td><td>bad to be bad</td></tr>
-          <tr data-headword="adaþa"><td lang="und">adaþa</td><td>good to be good</td></tr>
-          <tr data-headword="arabiza"><td lang="und">arabiza</td><td>language to be a language</td></tr>
-          <tr data-headword="araca"><td lang="und">araca</td><td>principle to be a principle</td></tr>
-          <tr data-headword="aracazi"><td lang="und">aracazi</td><td>logic to be logical</td></tr>
-          <tr data-headword="aracazirabiza"><td lang="und">aracazirabiza</td><td>logical language to be a logical language</td></tr>
-          <tr data-headword="orazibaþa"><td lang="und">orazibaþa</td><td>good language the self-designation of this language</td></tr>
-        </tbody>
-      </table>
-      <p class="empty-state" id="empty-state">No matching entries.</p>
-      <p class="source-note">Source: <a href="dictionary.txt">dictionary.txt</a>. The published page is a standalone HTML document; it does not fetch JSON or load vocabulary data at runtime.</p>
-    </section>
-  </main>
-  <footer class="site-footer"><a class="footer-brand" href="./">ORAZIBATHA</a><span>Dictionary reference</span><span><a href="grammar.html">Grammar →</a></span></footer>
-  <script>
-    (() => {
-      const input = document.getElementById('dictionary-search');
-      const rows = [...document.querySelectorAll('#dictionary-entries tr')];
-      const count = document.getElementById('entry-count');
-      const empty = document.getElementById('empty-state');
-      input.addEventListener('input', () => {
-        const query = input.value.trim().toLocaleLowerCase();
-        let visible = 0;
-        for (const row of rows) {
-          const match = row.textContent.toLocaleLowerCase().includes(query);
-          row.hidden = !match;
-          if (match) visible += 1;
-        }
-        count.textContent = visible + (visible === 1 ? ' ENTRY' : ' ENTRIES');
-        empty.style.display = visible ? 'none' : 'block';
-      });
-    })();
-  </script>
+<header class="site-header"><a class="wordmark" href="./">ORAZIBATHA</a><nav aria-label="Main navigation"><a href="grammar.html">Grammar</a><a href="dictionary.html" aria-current="page">Dictionary</a></nav></header>
+<main>
+<section class="page-hero"><p class="eyebrow">REFERENCE / DICTIONARY</p><h1>Dictionary</h1><p>Each entry gives its nominal meaning and its predicative reading.</p></section>
+<section class="dictionary-section" aria-label="Dictionary entries">
+<div class="dictionary-tools"><label class="sr-only" for="dictionary-search">Search dictionary</label><input id="dictionary-search" type="search" placeholder="Search words or meanings…" autocomplete="off"><span class="entry-count" id="entry-count">8 ENTRIES</span></div>
+<table class="dictionary-table"><thead><tr><th scope="col">ORAZIBATHA</th><th scope="col">ENGLISH</th></tr></thead><tbody id="dictionary-entries">
+<tr><td lang="und">ada</td><td>property / x is a property</td></tr>
+<tr><td lang="und">adaða</td><td>bad thing / x is bad</td></tr>
+<tr><td lang="und">adaþa</td><td>good thing / x is good</td></tr>
+<tr><td lang="und">arabiza</td><td>language / x is a language</td></tr>
+<tr><td lang="und">araca</td><td>principle / x is a principle</td></tr>
+<tr><td lang="und">aracazi</td><td>logic / x is logical</td></tr>
+<tr><td lang="und">aracazirabiza</td><td>logical language / x is a logical language</td></tr>
+<tr><td lang="und">orazibaþa</td><td>good language / x is a good language</td></tr>
+</tbody></table><p class="empty-state" id="empty-state">No matching entries.</p>
+</section>
+</main>
+<footer class="site-footer"><span class="footer-brand">ORAZIBATHA</span><span>Dictionary reference</span><span><a href="grammar.html">Grammar →</a></span></footer>
+<script>
+(() => {
+ const input=document.getElementById('dictionary-search');
+ const rows=[...document.querySelectorAll('#dictionary-entries tr')];
+ const count=document.getElementById('entry-count');
+ const empty=document.getElementById('empty-state');
+ input.addEventListener('input',()=>{
+  const q=input.value.trim().toLocaleLowerCase();let n=0;
+  for(const row of rows){const match=row.textContent.toLocaleLowerCase().includes(q);row.hidden=!match;if(match)n++;}
+  count.textContent=n+(n===1?' ENTRY':' ENTRIES');empty.style.display=n?'none':'block';
+ });
+})();
+</script>
 </body>
 </html>
