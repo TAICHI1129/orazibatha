@@ -1,8 +1,8 @@
-arabiza language to be a language
-araca principle to be a principle
-aracazi logic to be logical
-aracazirabiza logical language to be a logical language
-ada property to be a property
-adaþa good to be good
-adaða bad to be bad
-orazibaþa good language the self-designation of this language
+ada property / x is a property
+adaða bad thing / x is bad
+adaþa good thing / x is good
+arabiza language / x is a language
+araca principle / x is a principle
+aracazi logic / x is logical
+aracazirabiza logical language / x is a logical language
+orazibaþa good language / x is a good language
